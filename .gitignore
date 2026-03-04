@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+playwright-report/
+test-results/
+package-lock.json
+yarn.lock
+.DS_Store
+*.log
